@@ -147,7 +147,7 @@ I thrive on solving complex architectural problems, reverse engineering, and und
 ## 📫 &nbsp;Let's Connect
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/YOUR_LINKEDIN/">
+  <a href="https://www.linkedin.com/in/dani-ramírez-atienza-0ba5b2310/">
     <img src="https://img.shields.io/badge/-LinkedIn-0D1117?style=flat-square&logo=Linkedin&logoColor=blue" alt="LinkedIn">
   </a>&nbsp;
   <a href="https://twitter.com/YOUR_TWITTER">
@@ -156,7 +156,7 @@ I thrive on solving complex architectural problems, reverse engineering, and und
   <a href="https://t.me/YOUR_TELEGRAM">
     <img src="https://img.shields.io/badge/-Telegram-0D1117?style=flat-square&logo=Telegram&logoColor=2CA5E0" alt="Telegram">
   </a>&nbsp;
-  <a href="https://discord.com/users/YOUR_DISCORD_ID">
+  <a href="https://discord.com/users/darama3951">
     <img src="https://img.shields.io/badge/-Discord-0D1117?style=flat-square&logo=Discord&logoColor=5865F2" alt="Discord">
   </a>&nbsp;
   <a href="mailto:your.email@gmail.com">
