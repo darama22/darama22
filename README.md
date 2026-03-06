@@ -159,7 +159,7 @@ I thrive on solving complex architectural problems, reverse engineering, and und
   <a href="https://discord.com/users/darama3951">
     <img src="https://img.shields.io/badge/-Discord-0D1117?style=flat-square&logo=Discord&logoColor=5865F2" alt="Discord">
   </a>&nbsp;
-  <a href="mailto:your.email@gmail.com">
+  <a href="mailto:daniramirezatienza@gmail.co">
     <img src="https://img.shields.io/badge/-Email_Me-0D1117?style=flat-square&logo=Gmail&logoColor=red" alt="Email">
   </a>
 </p>
