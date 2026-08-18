@@ -4,7 +4,7 @@
 </div>
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=timeGradient&height=250&section=header&text=darama22&fontSize=80&animation=fadeIn&fontAlignY=35&desc=Cybersecurity%20%7C%20AI%20%7C%20Quantum%20Computing&descAlignY=55&descAlign=50" alt="Header Banner" width="100%">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=timeGradient&height=250&section=header&text=darama22&fontSize=80&animation=fadeIn&fontAlignY=35&desc=Cybersecurity%20%7C%20AI%20%7C%20Malware%20Research&descAlignY=55&descAlign=50" alt="Header Banner" width="100%">
 </div>
 
 <p align="center">
@@ -22,7 +22,7 @@
 
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=25&color=2EC866&center=true&vCenter=true&width=1000&height=80&lines=Cybersecurity+Specialist+%26+Ethical+Hacker;AI,+Machine+Learning+%26+Quantum+Enthusiast;Low-Level+Programming+Geek;Turning+Coffee+into+Exploits;I+inject+logic+into+chaos.)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=25&color=2EC866&center=true&vCenter=true&width=1000&height=80&lines=Cybersecurity+Specialist+%26+Ethical+Hacker;eJPT+Certified+%7C+Microsoft+Student+Ambassador;Malware+Research+%26+Threat+Intelligence;Low-Level+Programming+Geek;Turning+Coffee+into+Exploits;I+inject+logic+into+chaos.)](https://git.io/typing-svg)
 
 </div>
 
@@ -34,17 +34,29 @@
 
 ## 🧭 &nbsp;$ whoami
 
-> *I am a passionate tech enthusiast and security researcher operating in the critical intersection of **Cybersecurity, Artificial Intelligence, and Quantum Computing**. My mission is to analyze, understand, and secure complex digital infrastructures from the ground up.*
+> *Estudiante de Ingeniería Informática (Universidad de Huelva) e investigador de seguridad centrado en **ciberseguridad ofensiva, análisis de malware y automatización con IA**. Mi objetivo es analizar, entender y proteger infraestructuras digitales complejas desde sus cimientos.*
 
-I thrive on solving complex architectural problems, reverse engineering, and understanding the core mechanics of operating systems. Whether I am auditing networks as a Red Teamer, training neural networks to detect anomalies, or configuring virtual environments, I am always pushing the boundaries of my knowledge. I believe that to truly secure a system, you must first know exactly how to break it.
+Disfruto resolviendo problemas arquitectónicos complejos, haciendo ingeniería inversa y entendiendo el funcionamiento interno de los sistemas. Ya sea auditando redes, investigando familias de malware o entrenando modelos de IA para detección de anomalías, siempre estoy ampliando mis conocimientos. Creo que para proteger un sistema de verdad, primero hay que saber exactamente cómo romperlo.
 
 <br>
 
-## 📚 &nbsp;Currently Studying & Exploring
-- 🔭 **Working on:** Bridging the gap between AI automation and proactive threat detection.
-- 🌱 **Learning:** Post-Quantum Cryptography, Advanced Malware Analysis, and Next-Gen Exploit Development.
-- 👯 **Looking to collaborate on:** Open-source InfoSec tools and Machine Learning models.
-- 💬 **Ask me about:** Penetration Testing, Data Structures, Algorithms, or Low-Level Programming.
+## 📚 &nbsp;En qué estoy ahora
+- 🎓 **Certificado:** eJPT (INE Security) | Microsoft Student Ambassador (camino a Associate)
+- 🔭 **Trabajando en:** un hub de investigación de malware con backend en Flask, búsqueda bilingüe e integración con la API de MalwareBazaar.
+- 🌱 **Aprendiendo:** OSCP como próximo objetivo técnico, análisis avanzado de malware y desarrollo de exploits.
+- 🎯 **Objetivo a medio plazo:** especializarme en seguridad ofensiva / threat intelligence y trabajar en remoto para empresas internacionales.
+- 💬 **Pregúntame sobre:** Pentesting, redes, estructuras de datos, algoritmos o programación de bajo nivel.
+
+---
+
+## 🚀 &nbsp;Proyectos Destacados
+
+- 🦠 **Malware Research Hub** — Plataforma de investigación con familias y muestras de malware indexadas, backend Flask, búsqueda bilingüe e integración con la API de MalwareBazaar.
+- 🕶️ **Crimson Toolkit** — Conjunto de herramientas de ciberseguridad ofensiva.
+- 👻 **NET-PHANTOM** — Proyecto orientado a redes y sigilo/evasión.
+- 🔐 **Zero-Trust Launcher** — Implementación de principios Zero-Trust aplicados a lanzamiento/control de procesos.
+
+<p align="center"><i>Puedes ver el detalle de todos en mi perfil de GitHub más abajo 👇</i></p>
 
 ---
 
@@ -81,11 +93,10 @@ I thrive on solving complex architectural problems, reverse engineering, and und
   <img alt="Bash" src="https://img.shields.io/badge/GNU%20Bash-4EAA25?style=for-the-badge&logo=GNU%20Bash&logoColor=white"/>
 </p>
 
-### 🧠 AI, Quantum & Databases
+### 🧠 AI & Databases
 <p align="left">
   <img alt="TensorFlow" src="https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white"/>
   <img alt="PyTorch" src="https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white"/>
-  <img alt="IBM Quantum" src="https://img.shields.io/badge/IBM%20Quantum-052FAD?style=for-the-badge&logo=IBM&logoColor=white"/>
   <img alt="Jupyter" src="https://img.shields.io/badge/Jupyter-F37626.svg?style=for-the-badge&logo=Jupyter&logoColor=white"/>
   <img alt="MySQL" src="https://img.shields.io/badge/MySQL-00000F?style=for-the-badge&logo=mysql&logoColor=white"/>
   <img alt="MongoDB" src="https://img.shields.io/badge/MongoDB-%234ea94b.svg?&style=for-the-badge&logo=mongodb&logoColor=white"/>
@@ -96,6 +107,7 @@ I thrive on solving complex architectural problems, reverse engineering, and und
   <img alt="HTML5" src="https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white"/>
   <img alt="CSS3" src="https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white"/>
   <img alt="JavaScript" src="https://img.shields.io/badge/javascript-%23323330.svg?&style=for-the-badge&logo=javascript&logoColor=%23F7DF1E"/>
+  <img alt="Flask" src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white"/>
   <img alt="TailwindCSS" src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white"/>
   <img alt="NodeJS" src="https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white"/>
   <img alt="NPM" src="https://img.shields.io/badge/npm-CB3837?style=for-the-badge&logo=npm&logoColor=white"/>
@@ -150,26 +162,9 @@ I thrive on solving complex architectural problems, reverse engineering, and und
   <a href="https://www.linkedin.com/in/dani-ramírez-atienza-0ba5b2310/">
     <img src="https://img.shields.io/badge/-LinkedIn-0D1117?style=flat-square&logo=Linkedin&logoColor=blue" alt="LinkedIn">
   </a>&nbsp;
-  <a href="https://twitter.com/YOUR_TWITTER">
-    <img src="https://img.shields.io/badge/-Twitter-0D1117?style=flat-square&logo=Twitter&logoColor=1DA1F2" alt="Twitter">
-  </a>&nbsp;
-  <a href="https://t.me/YOUR_TELEGRAM">
-    <img src="https://img.shields.io/badge/-Telegram-0D1117?style=flat-square&logo=Telegram&logoColor=2CA5E0" alt="Telegram">
-  </a>&nbsp;
-  <a href="https://discord.com/users/darama3951">
-    <img src="https://img.shields.io/badge/-Discord-0D1117?style=flat-square&logo=Discord&logoColor=5865F2" alt="Discord">
-  </a>&nbsp;
-  <a href="mailto:daniramirezatienza@gmail.co">
+  <a href="mailto:daniramirezatienza@gmail.com">
     <img src="https://img.shields.io/badge/-Email_Me-0D1117?style=flat-square&logo=Gmail&logoColor=red" alt="Email">
   </a>
 </p>
 
 <br>
-
-<div align="center">
-  <code>"First, solve the problem. Then, write the code."</code>
-  <br>
-  <code>=========================</code>
-  <br>
-  <code>¯\_(ツ)_/¯</code>
-</div>
