@@ -8,7 +8,7 @@
 </div>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=darama22&style=flat-square&color=blueviolet&label=PROFILE+VIEWS" alt="Profile Views" />
+  <img src="https://api.visitorbadge.io/api/visitors?path=https%3A%2F%2Fgithub.com%2Fdarama22&label=PROFILE%20VIEWS&countColor=%238b5cf6&style=flat-square" alt="Profile Views" />
   &nbsp;
   <a href="https://github.com/darama22?tab=followers">
     <img src="https://img.shields.io/github/followers/darama22?style=social" alt="Followers" />
@@ -137,10 +137,10 @@ Disfruto resolviendo problemas arquitectónicos complejos, haciendo ingeniería 
 
 <div align="center">
   <a href="https://github.com/darama22">
-    <img width="48%" alt="GitHub Stats" src="https://github-readme-stats.vercel.app/api?username=darama22&theme=tokyonight&show_icons=true&bg_color=0D1117&hide_border=true&count_private=true&title_color=2EC866&icon_color=2EC866" />
+    <img width="48%" alt="GitHub Stats" src="https://github-readme-stats.vercel.app/api?username=darama22&theme=tokyonight&show_icons=true&bg_color=0D1117&hide_border=true&title_color=2EC866&icon_color=2EC866" />
   </a>
   <a href="https://github.com/darama22">
-    <img width="48%" alt="Top Languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=darama22&theme=tokyonight&layout=compact&bg_color=0D1117&hide_border=true&count_private=true&title_color=2EC866" />
+    <img width="48%" alt="Top Languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=darama22&theme=tokyonight&layout=compact&bg_color=0D1117&hide_border=true&title_color=2EC866" />
   </a>
 </div>
 
