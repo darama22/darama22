@@ -8,7 +8,7 @@
 </div>
 
 <p align="center">
-  <img src="https://api.visitorbadge.io/api/visitors?path=https%3A%2F%2Fgithub.com%2Fdarama22&label=PROFILE%20VIEWS&countColor=%238b5cf6&style=flat-square" alt="Profile Views" />
+  <img src="https://visitor-badge.laobi.icu/badge?page_id=darama22.darama22&left_text=PROFILE%20VIEWS" alt="Profile Views" />
   &nbsp;
   <a href="https://github.com/darama22?tab=followers">
     <img src="https://img.shields.io/github/followers/darama22?style=social" alt="Followers" />
